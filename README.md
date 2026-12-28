@@ -275,11 +275,11 @@ If one card fails, it is usually the provider service, not the README itself.
 </div>
 
 <!-- BLOG-POST-LIST:START -->
+- [PyMetrics: A Python Software Metrics Dataset from 94 Repositories](https://cagatayuresin.com/blog/pymetrics-python-software-metrics-dataset/)
 - [Odoo XMLRPC Wrapper 2.0.0: Python Automation for Odoo](https://cagatayuresin.com/blog/odoo-xmlrpc-wrapper-v2-python-automation/)
 - [T3 Gemstone O1: Open Source Edge AI Development Board](https://cagatayuresin.com/blog/t3-gemstone-o1-open-source-edge-ai-development-board/)
 - [KubeOwl: Agentic RAG for Kubernetes Operations](https://cagatayuresin.com/blog/kube-owl-agentic-rag-kubernetes-operations/)
 - [ITBench Explained: AI Agent Benchmark for IT Operations](https://cagatayuresin.com/blog/itbench-ai-agent-benchmark-it-operations/)
-- [Keel for Kubernetes: Simple Automated Deployments from Your Registry](https://cagatayuresin.com/blog/keel-kubernetes-automated-deployments/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
